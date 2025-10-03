@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Review + Payment</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Sidebar -->
+    <div class="sidebar">
+      <h2>Menu</h2>
+      <ul>
+        <li><a href="index.html">🍔 Foods</a></li>
+        <li><a href="drinks.html">🥤 Drinks</a></li>
+        <li><a href="desserts.html">🍨 Desserts</a></li>
+        <li><a href="review.html" class="active">🧾 Review</a></li>
+      </ul>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main">
+      <h1>Review Your Order</h1>
+      <div id="cart-summary">
+        <!-- Cart items will be loaded here -->
+      </div>
+      <div class="total">
+        <h2>Total: ₱<span id="total-price">0</span></h2>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <div class="footer">
+    <button id="back-btn">⬅ Back</button>
+    <button id="proceed-btn">💳 Proceed to Payment</button>
+    <button id="cancel-btn">❌ Cancel</button>
+    <button class="cart-btn">🛒 (0)</button>
+  </div>
+
+  <script src="review.js"></script>
+</body>
+</html>

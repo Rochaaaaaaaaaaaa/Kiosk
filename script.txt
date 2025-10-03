@@ -1,0 +1,18 @@
+function loadPage(page) {
+  fetch(page)
+    .then(res => res.text())
+    .then(data => {
+      document.getElementById("content").innerHTML = data;
+    });
+}
+
+// default load (Best Seller page)
+loadPage("bestseller.html");
+
+// global cart
+let cart = [];
+function addToCart(id, name, price, qtyId) {
+  const qty = parseInt(document.getElementById(qtyId).value);
+  cart.push({ id, name, price, qty });
+  console.log("Cart:", cart);
+}

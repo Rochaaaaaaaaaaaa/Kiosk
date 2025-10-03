@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mar Giero Restaurant - Best Seller</title>
+  <link rel="stylesheet" href="kiosk.css">
+</head>
+<body>
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <button onclick="location.href='index.html'">Best Seller</button>
+    <button onclick="location.href='drinks.html'">Drinks</button>
+    <button onclick="location.href='breakfast.html'">Breakfast</button>
+    <button onclick="location.href='desserts.html'">Desserts</button>
+  </div>
+
+  <!-- Main Content -->
+  <div class="content">
+    <h2>Best Seller</h2>
+    <div class="grid">
+      <div class="box" onclick="toggleDropdown(this)">Item A
+        <div class="dropdown">
+          <label>Qty: <input type="number" value="1" min="1"></label><br>
+          <button onclick="addToCart(event, 'Item A')">Add to Cart</button>
+        </div>
+      </div>
+      <div class="box" onclick="toggleDropdown(this)">Item B
+        <div class="dropdown">
+          <label>Qty: <input type="number" value="1" min="1"></label><br>
+          <button onclick="addToCart(event, 'Item B')">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <div class="footer">
+    <button>Next</button>
+    <button>Cancel</button>
+    <button onclick="location.href='review.html'">Review + Payment</button>
+    <button class="cart-btn">🛒 (0)</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
